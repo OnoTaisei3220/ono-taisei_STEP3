@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>世界一甘いお店</title>
+  <link rel="stylesheet" href="test.css">
+</head>
+<body>
+
+  <!-- ヘッダー部 -->
+  <div class="header">
+    <h2>世界一甘いお店</h2>
+  </div>
+
+  <!-- コンテナ（サイドバーとメイン） -->
+  <div class="container">
+    
+    <!-- サイドバー部 -->
+    <div class="sidebar">
+      <ul>
+        <li><a href="#top">・トップ</a></li>
+        <li><a href="#new">・新着情報</a></li>
+        <li><a href="#sweets">・おすすめのスイーツ</a></li>
+        <li><a href="#contact">・お問い合わせ</a></li>
+      </ul>
+    </div>
+
+    <!-- メイン部 -->
+    <div class="main">
+      <form>
+        <table>
+          <tr>
+            <th>お名前</th>
+            <td><input type="text" name="name" required></td>
+          </tr>
+          <tr>
+            <th>メールアドレス</th>
+            <td><input type="email" name="email" required></td>
+          </tr>
+          <tr>
+            <th>電話番号</th>
+            <td><input type="tel" name="phone"></td>
+          </tr>
+          <tr>
+            <th>お近くのお店</th>
+            <td>
+              <select name="region">
+                <option value="hokkaido">北海道・東北</option>
+                <option value="kanto">関東</option>
+                <option value="chubu">中部</option>
+                <option value="kansai">関西</option>
+                <option value="chugoku">中国・四国</option>
+                <option value="kyushu">九州・沖縄</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <th>お問い合わせ種別</th>
+            <td>
+              <div class="radio-group">
+                <label>
+                  <input type="radio" name="type" value="product"> 商品について
+                </label>
+                <label>
+                  <input type="radio" name="type" value="service"> 従業員について
+                </label>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <th>お問い合わせ内容</th>
+            <td>
+              <textarea name="message" placeholder="詳細を入力してください" required></textarea>
+            </td>
+          </tr>
+          <tr>
+            <td colspan="2">
+              <input type="submit" value="送信">
+            </td>
+          </tr>
+        </table>
+      </form>
+    </div>
+  </div>
+
+  <!-- フッター部 -->
+  <div class="footer">
+    © 2024 世界一甘いお店 All Rights Reserved.
+  </div>
+
+</body>
+</html>
